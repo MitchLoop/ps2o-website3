@@ -1,0 +1,95 @@
+/*
+ * PS2O Design System - CSS custom properties
+ * Transcribed from Design.md v1.0, section 9.1.
+ * Font families resolve through next/font variables set in app/layout.jsx.
+ */
+
+:root {
+  /* Brand colors (semantic) */
+  --ps2o-cyan: #136db7;
+  --ps2o-amber: #ba7517;
+  --ps2o-green: #3b6d11;
+
+  /* Neutrals */
+  --ps2o-ink: #1a1a18;
+  --ps2o-cream: #faf8f3;
+  --ps2o-paper: #ffffff;
+  --ps2o-dark: #0f0f0e;
+
+  /* Text tints (derived from ink) */
+  --ps2o-text-primary: rgba(26, 26, 24, 1);
+  --ps2o-text-secondary: rgba(26, 26, 24, 0.78);
+  --ps2o-text-muted: rgba(26, 26, 24, 0.65);
+  --ps2o-text-subtle: rgba(26, 26, 24, 0.55);
+  --ps2o-text-faint: rgba(26, 26, 24, 0.45);
+  --ps2o-text-whisper: rgba(26, 26, 24, 0.3);
+
+  /* Borders */
+  --ps2o-border-primary: rgba(26, 26, 24, 0.15);
+  --ps2o-border-muted: rgba(26, 26, 24, 0.2);
+  --ps2o-border-subtle: rgba(26, 26, 24, 0.1);
+
+  /* Accent tinted surfaces (featured cards) */
+  --ps2o-surface-accent: rgba(255, 255, 255, 0.55);
+
+  /* Typography (next/font variables wire in via --font-* fallbacks) */
+  --ps2o-font-display: var(--font-fraunces), Georgia, serif;
+  --ps2o-font-body: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  --ps2o-font-mono: var(--font-jetbrains), "SF Mono", Consolas, monospace;
+
+  /* Spacing */
+  --ps2o-space-0: 4px;
+  --ps2o-space-1: 8px;
+  --ps2o-space-2: 12px;
+  --ps2o-space-3: 16px;
+  --ps2o-space-4: 20px;
+  --ps2o-space-5: 24px;
+  --ps2o-space-6: 32px;
+  --ps2o-space-7: 48px;
+  --ps2o-space-8: 64px;
+  --ps2o-space-9: 72px;
+  --ps2o-space-10: 80px;
+
+  /* Radius */
+  --ps2o-radius-sm: 6px;
+  --ps2o-radius-md: 10px;
+  --ps2o-radius-lg: 12px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--ps2o-cream);
+  color: var(--ps2o-text-primary);
+  font-family: var(--ps2o-font-body);
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--ps2o-cyan);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+}

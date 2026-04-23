@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python .graphify_ast.py)",
+      "PowerShell(python .graphify_detect.py)",
+      "PowerShell(python .graphify_merge.py)",
+      "PowerShell(python .graphify_build.py)",
+      "PowerShell(python .graphify_inspect.py)",
+      "PowerShell(python .graphify_label.py)",
+      "PowerShell(python .graphify_html.py)",
+      "PowerShell(python .graphify_finish.py)",
+      "PowerShell(npm install *)",
+      "PowerShell(npm run *)",
+      "PowerShell($deadline = \\(Get-Date\\).AddSeconds\\(30\\); $ok = $false; while \\(\\(Get-Date\\) -lt $deadline\\) { try { $null = Invoke-WebRequest -Uri \"http://localhost:3000/\" -UseBasicParsing -TimeoutSec 2; $ok = $true; break } catch { Start-Sleep -Milliseconds 500 } }; if \\($ok\\) { Write-Host \"dev server ready\" } else { Write-Host \"dev server did not come up in 30s\"; exit 1 })"
+    ]
+  }
+}
